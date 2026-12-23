@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090c">
+<meta name="description" content="NOVATRIX DIGITAL — Innovation beyond limits. Android applications, websites and digital solutions.">
+<title>NOVATRIX DIGITAL | Innovation Beyond Limits</title>
+<style>
+:root{--bg:#08090c;--panel:#13151b;--gold:#d8b45a;--gold2:#f2d98b;--muted:#b4b1a9;--line:rgba(216,180,90,.25);--white:#f7f5ef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 70% -20%,#4b3918 0,transparent 42%),var(--bg);color:var(--white);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,9,12,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:950;letter-spacing:1.7px;color:var(--gold);font-size:1.02rem}.brand span{color:var(--white)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.9rem}.navlinks a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:8px 11px;border-radius:8px}
+.hero{padding:90px 0 70px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:38px;min-height:570px}.eyebrow{color:var(--gold);font-size:.76rem;letter-spacing:2.4px;font-weight:850}.hero h1{font-size:clamp(2.8rem,7vw,5.4rem);line-height:1.02;letter-spacing:-2px;margin:15px 0}.hero h1 span{color:var(--gold);text-shadow:0 0 30px #d8b45a35}.hero p{color:var(--muted);max-width:590px;font-size:1.05rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:8px;font-weight:800;border:1px solid var(--gold);color:#171208;background:linear-gradient(135deg,var(--gold2),var(--gold))}.btn.secondary{background:transparent;color:var(--gold)}
+.visual{position:relative;min-height:340px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#1a1b20,#0c0d11);display:grid;place-items:center;overflow:hidden;box-shadow:0 25px 80px #0009}.orb{width:min(65%,260px);aspect-ratio:1;border-radius:50%;border:1px solid #d8b45a88;display:grid;place-items:center;box-shadow:0 0 0 20px #d8b45a0a,0 0 0 42px #d8b45a08,0 0 55px #d8b45a22}.orb strong{font-size:2.3rem;letter-spacing:5px;color:var(--gold)}.visual small{position:absolute;bottom:22px;color:var(--muted);letter-spacing:2px;font-size:.68rem}
+section{padding:62px 0}.head{margin-bottom:25px}.head small{color:var(--gold);letter-spacing:2px;font-weight:850}.head h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:5px 0}.head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#17191f,var(--panel));border:1px solid var(--line);border-radius:14px;padding:21px;min-width:0}.symbol{font-size:1.55rem;color:var(--gold)}.card h3{margin:9px 0 5px}.card p{color:var(--muted);font-size:.92rem;margin:0}.tag{display:inline-block;border:1px solid var(--line);color:var(--gold);padding:3px 9px;border-radius:30px;font-size:.72rem;margin:12px 5px 0 0}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.person{display:flex;gap:20px;align-items:center;padding:23px;border:1px solid var(--line);background:var(--panel);border-radius:15px;min-width:0}.portrait{width:116px;height:116px;flex:0 0 116px;border-radius:50%;object-fit:cover;object-position:center 28%;border:2px solid var(--gold);box-shadow:0 0 22px #d8b45a26}.person h3{margin:0}.person p{color:var(--muted);margin:3px 0}.person a{color:var(--gold);font-size:.9rem;overflow-wrap:anywhere}.role{font-size:.72rem;letter-spacing:1.4px;color:var(--gold);font-weight:850}
+.project-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.status{color:var(--gold);font-size:.7rem;border:1px solid var(--line);padding:3px 7px;border-radius:30px}.project-link{color:var(--gold);font-size:.88rem;font-weight:750}.contact{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(120deg,#211b10,#101115)}footer{padding:26px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;text-align:center}footer a{color:var(--gold);margin-left:12px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0 40px;min-height:auto}.visual{min-height:260px}.grid{grid-template-columns:1fr}.people{grid-template-columns:1fr}.person{align-items:center}.portrait{width:88px;height:88px;flex-basis:88px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#0b0c10;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;gap:13px}.navlinks.open{display:flex}.menu{display:block}.contact{align-items:flex-start;flex-direction:column}}
+@media(max-width:390px){.person{gap:12px;padding:16px}.portrait{width:76px;height:76px;flex-basis:76px}.person h3{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">NOVATRIX <span>DIGITAL</span></a><button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">MENU ☰</button><nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#team">Leadership</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<div class="wrap hero" id="home"><div><div class="eyebrow">DIGITAL INNOVATION • APPLICATIONS • WEB</div><h1>Build the<br><span>Next Digital.</span></h1><p>NOVATRIX DIGITAL creates practical digital experiences through Android applications, modern websites and technology-led solutions.</p><p class="eyebrow">INNOVATION BEYOND LIMITS</p><div class="actions"><a class="btn" href="#contact">Start a Project ↗</a><a class="btn secondary" href="#services">Explore Services</a></div></div><div class="visual" aria-label="NOVATRIX DIGITAL brand graphic"><div class="orb"><strong>ND</strong></div><small>INNOVATION BEYOND LIMITS</small></div></div>
+<section id="services"><div class="wrap"><div class="head"><small>WHAT WE CREATE</small><h2>Digital solutions that move ideas forward.</h2><p>Focused on useful products, clean experiences and dependable delivery.</p></div><div class="grid">
+<article class="card"><div class="symbol">◈</div><h3>Android APK Development</h3><p>Application concepts and Android experiences designed around real user needs.</p><span class="tag">Android</span><span class="tag">APK</span></article>
+<article class="card"><div class="symbol">⌘</div><h3>Website Development</h3><p>Responsive websites and digital portfolios that present your brand professionally.</p><span class="tag">Web</span><span class="tag">Responsive</span></article>
+<article class="card"><div class="symbol">✧</div><h3>Digital Solutions</h3><p>Creative technology support, product ideas and practical digital workflows.</p><span class="tag">Innovation</span><span class="tag">Technology</span></article>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="head"><small>OUR WORK</small><h2>Featured projects</h2><p>Projects published by the NOVATRIX DIGITAL admin team.</p></div><div class="grid" id="projectGrid"><article class="card"><p>Loading projects…</p></article></div></div></section>
+<section id="team"><div class="wrap"><div class="head"><small>LEADERSHIP</small><h2>People behind the vision.</h2><p>Building with ambition, responsibility and a focus on innovation.</p></div><div class="people">
+<article class="person"><img class="portrait" src="images/ceo-dinesh-revatkar.jpg" alt="Dinesh Revatkar, CEO"><div><div class="role">CEO</div><h3>Dinesh Revatkar</h3><p>Chief Executive Officer</p><a href="tel:+916233774312">+91 62337 74312</a></div></article>
+<article class="person"><img class="portrait" src="images/owner-shubham-patmase.jpg" alt="Shubham Patmase, Owner"><div><div class="role">OWNER &amp; FOUNDER</div><h3>Shubham Patmase</h3><p>Owner &amp; Founder</p><a href="tel:+919993351172">+91 99933 51172</a></div></article>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">LET'S BUILD SOMETHING</div><h2 style="margin:5px 0">Have an idea?</h2><p style="color:var(--muted);margin:0">Connect with our team and take the next step.</p></div><div class="actions" style="margin:0"><a class="btn secondary" href="tel:+916233774312">CEO</a><a class="btn" href="tel:+919993351172">Owner / Founder</a></div></div></div></section>
+</main><footer><div class="wrap">© <span id="year"></span> NOVATRIX DIGITAL · INNOVATION BEYOND LIMITS <a href="admin.html">Admin Panel</a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+"use strict";
+document.getElementById("year").textContent=String(new Date().getFullYear());
+const menuBtn=document.getElementById("menuBtn"),nav=document.getElementById("navlinks");
+menuBtn.addEventListener("click",()=>{const open=nav.classList.toggle("open");menuBtn.setAttribute("aria-expanded",String(open));});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuBtn.setAttribute("aria-expanded","false");}));
+(async()=>{
+ const grid=document.getElementById("projectGrid");
+ try{
+  if(!window.supabase){grid.textContent="Project list is temporarily unavailable.";return;}
+  const client=window.supabase.createClient("https://laxbgwmuwaztvvsiqvdm.supabase.co","sb_publishable_FpCa8O5GUrsO8l2VVhHH5g_5iHb4Yrd");
+  const {data,error}=await client.from("projects").select("id,title,description,github_url").eq("is_published",true).order("created_at",{ascending:false});
+  if(error)throw error;
+  grid.replaceChildren();
+  if(!data||!data.length){grid.innerHTML='<article class="card"><h3>New projects coming soon</h3><p>Our team is preparing the next set of digital projects.</p></article>';return;}
+  data.forEach(p=>{
+   const card=document.createElement("article");card.className="card";
+   const top=document.createElement("div");top.className="project-top";
+   const symbol=document.createElement("span");symbol.className="symbol";symbol.textContent="◈";
+   const badge=document.createElement("span");badge.className="status";badge.textContent="PUBLISHED";top.append(symbol,badge);
+   const h=document.createElement("h3");h.textContent=p.title||"Untitled project";
+   const desc=document.createElement("p");desc.textContent=p.description||"";
+   card.append(top,h,desc);
+   if(p.github_url){try{const u=new URL(p.github_url);if(["https:","http:"].includes(u.protocol)){const link=document.createElement("a");link.className="project-link";link.href=u.href;link.target="_blank";link.rel="noopener noreferrer";link.textContent="View project ↗";card.append(link);}}catch{}}
+   grid.append(card);
+  });
+ }catch(err){console.error("Project loading error",err);grid.textContent="Projects are temporarily unavailable. Please try again later.";}
+})();
+</script>
+</body></html>
